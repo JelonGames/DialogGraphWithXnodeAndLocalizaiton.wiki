@@ -31,6 +31,6 @@ We are now ready to complete the graph.
 ![CompleteGraph](./Images/Graph.png) <br>
 
 ## What's next?
-- [More information about nodes](./Nodes.md)
-- [More information about graph](./Graph.md)
-- [Additional elements](./Additional.md)
+- [More information about nodes](https://github.com/JelonGames/DialogGraphWithXnodeAndLocalizaiton/wiki/Nodes)
+- [More information about graph](https://github.com/JelonGames/DialogGraphWithXnodeAndLocalizaiton/wiki/Graph)
+- [Additional elements](https://github.com/JelonGames/DialogGraphWithXnodeAndLocalizaiton/wiki/Additional)
