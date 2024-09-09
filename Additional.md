@@ -3,9 +3,9 @@
 ## Addition of an event node that calls methods in the monobehavior
 Event nodes and end nodes perform serialised events. In order to execute an event on the stage, a reference to UnityEvent is required in the objects.
 The Speaker object and the IListener interface have been prepared for this.
-
-![UsingListener](/Images/Additionals/02.UsingListener.png)
-![EventNodeExecuteMethodsInScene](/Images/Additionals/01.EventNodeExecuteMethodInScene.png)
+<br>
+![UsingListener](./Images/Additionals/02.UsingListener.png) <br>
+![EventNodeExecuteMethodsInScene](./Images/Additionals/01.EventNodeExecuteMethodInScene.png)
 
 ### Speaker
 Speaker is a scriptable object and stores all references to objects inheriting from the IListener interface. Such an object can be assigned to an Event node with a call to the ‘Invoke’ method. This method executes all events in the stored objects.

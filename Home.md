@@ -8,28 +8,29 @@ Install all dependencies before installation.
 4. [optional - it should install itself] Install Localization
 
 Then you can proceed to install the tool:
-1. Open Package Manager
+1. Open Package Manager <br>
 ![01Instalation](./Images/Instalation/01.Instalation.png)
-2. Select “Add package from git URL” options.
+2. Select “Add package from git URL” options. <br>
 ![02Instalation](./Images/Instalation/02.Instalation.png)
-3. Paste “https://github.com/JelonGames/DialogGraphWithXnodeAndLocalizaiton.git”
-1[03Instalation](./Images/Instalation/03.Instalation.png)
+3. Paste “https://github.com/JelonGames/DialogGraphWithXnodeAndLocalizaiton.git” <br>
+![03Instalation](./Images/Instalation/03.Instalation.png)
 
 ## Create first dialogue graph
 The graph is created just like any other component in unity. Choose Create -> Tools -> Dialog -> Dialog Graph
 The default nodes that are created with each graph are ‘StartNode’ and ‘EndNode’. (StartNode is one and cannot be deleted).
 ![CreateBlankGraph](./Images/CreateGraph/01.CreateBlankGraph.png)
 
-Once the graph has been created, the localization tables need to be prepared and added to the `Dialogue` group. [Documentation Localization](https://docs.unity3d.com/Packages/com.unity.localization@1.0/manual/index.html).
+Once the graph has been created, the localization tables need to be prepared and added to the `Dialogue` group. 
+[Documentation Localization](https://docs.unity3d.com/Packages/com.unity.localization@1.0/manual/index.html).
 Because the `Table Localization Reference` variable retrieves all localization tables from the `Dialogue` group.
-`Selected Preview Local` displays the available languages in the localization table used to display the preview in the indicated language.
-![CreateLocalizationTable](./Images/CreateGraph/02.CreateLocalizationTable.png)
+`Selected Preview Local` displays the available languages in the localization table used to display the preview in the indicated language. <br>
+![CreateLocalizationTable](./Images/CreateGraph/02.CreateLocalizationTable.png) <br>
 ![CreateLocalizationTable](./Images/CreateGraph/03.CreateLocalizationTable.png)
 
 We are now ready to complete the graph.
-![CompleteGraph](./Images/Graph.png)
+![CompleteGraph](./Images/Graph.png) <br>
 
 ## What's next?
-- [More information about nodes](/Nodes.md)
-- [More information about graph](/Graph.md)
-- [Additional elements](/Additional.md)
+- [More information about nodes](./Nodes.md)
+- [More information about graph](./Graph.md)
+- [Additional elements](./Additional.md)
